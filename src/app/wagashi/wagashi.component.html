@@ -1,0 +1,46 @@
+<article class="detail-view container-fluid px-0">
+  <div class="row g-0 g-md-5 align-items-center">
+
+    <div class="col-12 col-md-5">
+      <img src="assets/images/wagashi.jpg" alt="Wagashi de Temporada de Hanami Sweets" class="detail-image"/>
+    </div>
+
+    <div class="col-12 col-md-7 ps-md-4 pt-4 pt-md-0">
+      <span class="badge-lila detail-tag">🌸 Premium</span>
+      <h2>Wagashi de Temporada</h2>
+      <div class="divider"><span class="divider-icon">✿</span></div>
+
+      <p class="detail-text">
+        El <em>wagashi</em> es mucho más que un dulce: es una forma de arte comestible que
+        captura la esencia de cada estación. Cada pieza de <em>nerikiri</em> o <em>yokan</em>
+        reproduce motivos de la naturaleza —flores, hojas, nieve— con una precisión escultórica
+        que requiere años de aprendizaje.
+      </p>
+      <p class="detail-text mt-3">
+        Nuestra artesana wagashi-shi, formada en Kioto, renueva la carta cuatro veces al año
+        para que cada visita sea una nueva experiencia visual y sensorial.
+      </p>
+
+      <div class="table-responsive mt-4">
+        <table class="table temporada-table">
+          <thead>
+            <tr>
+              <th>Estación</th>
+              <th>Colección</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr *ngFor="let t of temporadas">
+              <td>
+                <span class="estacion-dot" [style.background-color]="t.color"></span>
+                <strong>{{ t.estacion }}</strong>
+              </td>
+              <td>{{ t.motivo }}</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+  </div>
+</article>

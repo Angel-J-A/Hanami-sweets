@@ -1,0 +1,30 @@
+<article class="detail-view container-fluid px-0">
+  <div class="row g-0 g-md-5 align-items-center">
+
+    <div class="col-12 col-md-5">
+      <img src="assets/images/dorayaki.jpg" alt="Dorayaki de Hanami Sweets" class="detail-image"/>
+    </div>
+
+    <div class="col-12 col-md-7 ps-md-4 pt-4 pt-md-0">
+      <span class="badge-lila detail-tag">🥞 Favorito</span>
+      <h2>Dorayaki</h2>
+      <div class="divider"><span class="divider-icon">✿</span></div>
+
+      <p class="detail-text">
+        El <em>dorayaki</em> es quizás el wagashi más querido de Japón. Dos tortitas esponjosas
+        —llamadas <em>kasutera</em>— cocinadas a temperatura controlada sobre plancha de
+        hierro fundido, ligeramente caramelizadas y aromáticas a miel, abrazando un generoso
+        corazón de <em>tsubuan</em> (pasta de judía roja con textura).
+      </p>
+      <p class="detail-text mt-3">
+        En Hanami Sweets cocemos el <em>anko</em> durante cuatro horas con azúcar de caña
+        sin refinar. El resultado: un relleno profundo, ligeramente dulce y con cuerpo propio.
+      </p>
+
+      <ul class="ingredientes-lista mt-4">
+        <li *ngFor="let ing of ingredientes">{{ ing }}</li>
+      </ul>
+    </div>
+
+  </div>
+</article>

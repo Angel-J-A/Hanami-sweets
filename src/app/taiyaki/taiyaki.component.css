@@ -1,0 +1,40 @@
+.rellenos-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.8rem;
+}
+.relleno-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.8rem;
+  padding: 0.9rem 1rem;
+  background: var(--color-lila-pale);
+  border-radius: 12px;
+  border: 1px solid var(--color-lila-light);
+  transition: all 0.25s ease;
+}
+.relleno-card:hover {
+  background: white;
+  box-shadow: var(--shadow-soft);
+  transform: translateY(-2px);
+}
+.relleno-icono {
+  font-size: 1.4rem;
+  flex-shrink: 0;
+}
+.relleno-tipo {
+  font-family: 'Shippori Mincho', serif;
+  font-size: 0.9rem;
+  color: var(--color-text);
+  display: block;
+  margin-bottom: 0.15rem;
+}
+.relleno-desc {
+  font-size: 0.8rem;
+  color: var(--color-text-light);
+  line-height: 1.5;
+  margin: 0;
+}
+@media (max-width: 576px) {
+  .rellenos-grid { grid-template-columns: 1fr; }
+}

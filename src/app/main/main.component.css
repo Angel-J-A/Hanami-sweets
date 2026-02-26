@@ -1,0 +1,57 @@
+.site-main {
+  flex: 1;
+  padding: 4rem 0;
+  background-color: var(--color-bg);
+}
+.section-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+.section-label {
+  font-size: 0.85rem;
+  letter-spacing: 0.15em;
+  display: block;
+  margin-bottom: 0.6rem;
+  font-style: italic;
+}
+.section-title { color: var(--color-text); margin-bottom: 0.8rem; }
+.section-desc  { max-width: 540px; margin: 0 auto; }
+
+.card-img-wrapper {
+  position: relative;
+  overflow: hidden;
+  height: 200px;
+}
+.card-img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.45s ease;
+}
+.article-card:hover .card-img-wrapper img { transform: scale(1.07); }
+.article-badge { position: absolute; top: 12px; right: 12px; }
+
+.card-emoji { font-size: 1.5rem; margin-bottom: 0.35rem; }
+
+.btn-ver {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 1.1rem;
+  font-family: 'Zen Kaku Gothic New', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-lila-dark);
+  text-decoration: none;
+  border-bottom: 1.5px solid var(--color-lila-light);
+  padding-bottom: 2px;
+  transition: all 0.25s ease;
+}
+.btn-ver:hover {
+  color: var(--color-lila);
+  gap: 0.7rem;
+  border-bottom-color: var(--color-lila);
+}
+.detail-section { margin-top: 3rem; }

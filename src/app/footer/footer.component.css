@@ -1,0 +1,119 @@
+.site-footer {
+  background: linear-gradient(160deg, #2a2035 0%, #3d2d5e 100%);
+  color: rgba(255,255,255,0.75);
+  margin-top: auto;
+}
+
+.footer-top .container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 3rem;
+  padding: 3.5rem 1rem;
+}
+
+.footer-logo-jp {
+  font-family: 'Noto Serif JP', serif;
+  font-size: 2rem;
+  color: #e8b4c8;
+  display: block;
+  letter-spacing: 0.1em;
+}
+.footer-logo-text {
+  font-family: 'Shippori Mincho', serif;
+  font-size: 1.5rem;
+  color: white;
+  display: block;
+  margin-bottom: 0.6rem;
+}
+.footer-tagline {
+  font-family: 'Noto Serif JP', serif;
+  font-size: 0.88rem;
+  color: rgba(255,255,255,0.45);
+  line-height: 1.8;
+}
+.footer-tagline em { color: #d4cce8; }
+
+/* Nav */
+.footer-nav-title {
+  font-family: 'Zen Kaku Gothic New', sans-serif;
+  font-size: 0.7rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #d4cce8;
+  margin-bottom: 1.2rem;
+  font-weight: 500;
+}
+.footer-nav-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.footer-nav-link {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: rgba(255,255,255,0.6);
+  text-decoration: none;
+  font-family: 'Noto Serif JP', serif;
+  font-size: 0.95rem;
+  padding: 0.3rem 0;
+  border-bottom: 1px solid transparent;
+  transition: all 0.25s ease;
+}
+.footer-nav-link:hover {
+  color: #d4cce8;
+  border-bottom-color: rgba(212,204,232,0.3);
+  padding-left: 4px;
+}
+.footer-nav-link.active {
+  color: #e8b4c8;
+  font-weight: 500;
+}
+.nav-emoji { font-size: 1.05rem; }
+
+.footer-address {
+  font-style: normal;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.footer-address p {
+  font-family: 'Noto Serif JP', serif;
+  font-size: 0.88rem;
+  color: rgba(255,255,255,0.5);
+  line-height: 1.7;
+}
+.horario {
+  color: #d4cce8 !important;
+  font-weight: 400 !important;
+}
+
+.footer-bottom { border-top: 1px solid rgba(255,255,255,0.07); }
+.footer-bottom .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 1rem;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.footer-copy,
+.footer-credits {
+  font-family: 'Zen Kaku Gothic New', sans-serif;
+  font-size: 0.75rem;
+  color: rgba(255,255,255,0.3);
+  font-weight: 300;
+}
+
+@media (max-width: 768px) {
+  .footer-top .container {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    padding: 2.5rem 1rem;
+  }
+  .footer-bottom .container {
+    flex-direction: column;
+    text-align: center;
+  }
+}

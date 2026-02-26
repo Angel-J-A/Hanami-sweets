@@ -1,0 +1,175 @@
+/* ============================================
+   HANAMI SWEETS - Hoja de Estilos Principal
+   Proyecto Angular - Repostería Japonesa
+   ============================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400;600;700&family=Zen+Kaku+Gothic+New:wght@300;400;500&family=Shippori+Mincho:wght@400;500;600&display=swap');
+
+/* ---- Variables CSS ---- */
+:root {
+  --color-bg:          #faf7f5;
+  --color-lila:        #9b8ec4;
+  --color-lila-dark:   #6b5b9e;
+  --color-lila-light:  #d4cce8;
+  --color-lila-pale:   #ede9f5;
+  --color-beige:       #f0e8dc;
+  --color-beige-dark:  #d6c4a8;
+  --color-sakura:      #e8b4c8;
+  --color-text:        #2a2035;
+  --color-text-mid:    #5a4e72;
+  --color-text-light:  #8a7aa0;
+  --color-white:       #ffffff;
+  --font-display:      'Shippori Mincho', 'Noto Serif JP', serif;
+  --font-body:         'Noto Serif JP', serif;
+  --font-ui:           'Zen Kaku Gothic New', sans-serif;
+  --shadow-soft:       0 4px 30px rgba(107, 91, 158, 0.08);
+  --shadow-card:       0 8px 40px rgba(107, 91, 158, 0.12);
+  --radius-card:       20px;
+  --transition:        all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ---- Reset & Base ---- */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-size: 17px;
+  line-height: 1.85;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ---- Tipografía ---- */
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+h1 { font-size: clamp(2rem, 5vw, 3.2rem); }
+h2 { font-size: clamp(1.5rem, 3vw, 2.2rem); }
+h3 { font-size: clamp(1.15rem, 2vw, 1.6rem); }
+
+p {
+  font-family: var(--font-body);
+  font-weight: 300;
+  font-size: 1rem;
+  line-height: 1.95;
+  color: var(--color-text-light);
+}
+
+/* ---- Separador decorativo ---- */
+.divider {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+.divider::before,
+.divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(to right, transparent, var(--color-lila-light), transparent);
+}
+.divider-icon {
+  color: var(--color-lila);
+  font-size: 1rem;
+}
+
+/* ---- Tarjetas de artículo ---- */
+.article-card {
+  background: var(--color-white);
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+  transition: var(--transition);
+  border: 1px solid var(--color-lila-pale);
+}
+.article-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 24px 60px rgba(107, 91, 158, 0.18);
+}
+.article-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  transition: var(--transition);
+}
+.article-card:hover img {
+  transform: scale(1.05);
+}
+.article-card .card-body {
+  padding: 1.6rem;
+}
+.article-card .card-title {
+  font-family: var(--font-display);
+  color: var(--color-text);
+  margin-bottom: 0.5rem;
+  font-size: 1.25rem;
+}
+.article-card .card-text {
+  color: var(--color-text-light);
+  font-size: 0.95rem;
+  line-height: 1.85;
+}
+
+/* ---- Badge ---- */
+.badge-lila {
+  background: var(--color-lila);
+  color: white;
+  font-family: var(--font-ui);
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 0.28rem 0.75rem;
+  border-radius: 20px;
+}
+
+/* ---- Animaciones ---- */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(28px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes petalFall {
+  0%   { opacity: 0; transform: translateY(-10px) rotate(0deg); }
+  100% { opacity: 1; transform: translateY(0)     rotate(8deg); }
+}
+.fade-in            { animation: fadeInUp 0.75s ease both; }
+.fade-in-delay-1    { animation-delay: 0.1s; }
+.fade-in-delay-2    { animation-delay: 0.22s; }
+.fade-in-delay-3    { animation-delay: 0.34s; }
+.fade-in-delay-4    { animation-delay: 0.46s; }
+
+/* ---- Vista de detalle ---- */
+.detail-view        { padding: 3rem 0; }
+.detail-image {
+  width: 100%;
+  max-height: 460px;
+  object-fit: cover;
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  margin-bottom: 2rem;
+}
+.detail-tag         { display: inline-block; margin-bottom: 0.8rem; }
+.detail-view h2     { color: var(--color-text); margin-bottom: 0.8rem; }
+.detail-text {
+  font-size: 1.05rem;
+  line-height: 2;
+  max-width: 660px;
+}
+
+/* ---- Utilidades ---- */
+.text-lila   { color: var(--color-lila); }
+.text-lila-dark { color: var(--color-lila-dark); }
+.bg-pale     { background-color: var(--color-lila-pale); }
+.font-display { font-family: var(--font-display); }

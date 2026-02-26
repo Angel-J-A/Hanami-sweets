@@ -1,0 +1,36 @@
+<article class="detail-view container-fluid px-0">
+  <div class="row g-0 g-md-5 align-items-center">
+
+    <div class="col-12 col-md-5">
+      <img src="assets/images/taiyaki.jpg" alt="Taiyaki de Hanami Sweets" class="detail-image"/>
+    </div>
+
+    <div class="col-12 col-md-7 ps-md-4 pt-4 pt-md-0">
+      <span class="badge-lila detail-tag">🐟 Signature</span>
+      <h2>Taiyaki</h2>
+      <div class="divider"><span class="divider-icon">✿</span></div>
+
+      <p class="detail-text">
+        El <em>taiyaki</em> —literalmente "pez asado"— nació en Tokio en 1909 y sigue siendo
+        uno de los dulces de calle más queridos de Japón. Su masa, similar a un gofre pero
+        más tierna, se cocina en un molde con la forma característica de un pez <em>tai</em>
+        (pagro), símbolo de buena fortuna en la cultura japonesa.
+      </p>
+      <p class="detail-text mt-3">
+        En Hanami Sweets los horneamos al momento: la espera de tres minutos frente al
+        horno forma parte de la experiencia.
+      </p>
+
+      <div class="rellenos-grid mt-4">
+        <div *ngFor="let r of rellenos" class="relleno-card">
+          <span class="relleno-icono">{{ r.icono }}</span>
+          <div>
+            <strong class="relleno-tipo">{{ r.tipo }}</strong>
+            <p class="relleno-desc">{{ r.desc }}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</article>

@@ -1,0 +1,53 @@
+<footer class="site-footer">
+  <div class="footer-top">
+    <div class="container">
+
+      <div class="footer-brand">
+        <span class="footer-logo-jp">花見</span>
+        <span class="footer-logo-text">Hanami Sweets</span>
+        <p class="footer-tagline">
+          Tradición japonesa, sabor de presente.<br>
+          <em>和菓子の心 · El alma del wagashi.</em>
+        </p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Navegación de artículos">
+        <p class="footer-nav-title">Explorar</p>
+        <ul class="footer-nav-list">
+          <li *ngFor="let link of navLinks">
+            <a
+              [routerLink]="link.route"
+              routerLinkActive="active"
+              class="footer-nav-link"
+            >
+              <span class="nav-emoji">{{ link.emoji }}</span>
+              {{ link.label }}
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="footer-contact">
+        <p class="footer-nav-title">Visítanos</p>
+        <address class="footer-address">
+          <p>📍 Carrer de les Flors, 28<br>Barcelona, 08001</p>
+          <p>📞 +34 93 111 2233</p>
+          <p>✉️ konichiwa&#64;hanamisweets.es</p>
+          <p class="horario">Lun–Sáb: 10:00 – 20:00</p>
+        </address>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container">
+      <p class="footer-copy">
+        &copy; {{ year }} Hanami Sweets · Proyecto Angular · Todos los derechos reservados
+      </p>
+      <p class="footer-credits">
+        Elaborado con <span class="text-lila">♥</span> y mucho matcha
+      </p>
+    </div>
+  </div>
+</footer>

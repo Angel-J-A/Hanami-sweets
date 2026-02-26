@@ -1,0 +1,22 @@
+.sabores-label {
+  font-family: 'Zen Kaku Gothic New', sans-serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--color-lila);
+  margin-bottom: 0.8rem;
+  font-weight: 500;
+}
+.sabores-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.sabor-chip {
+  font-family: 'Noto Serif JP', serif;
+  font-size: 0.85rem;
+  padding: 0.28rem 0.85rem;
+  border-radius: 20px;
+  border: 1px solid;
+  font-weight: 400;
+}

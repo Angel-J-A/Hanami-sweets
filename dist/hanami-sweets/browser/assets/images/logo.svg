@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- Fondo circular -->
+  <circle cx="50" cy="50" r="48" fill="#6b5b9e" stroke="#d4cce8" stroke-width="2"/>
+
+  <!-- Pétalos de sakura decorativos de fondo -->
+  <ellipse cx="50" cy="22" rx="5" ry="8" fill="#e8b4c8" opacity="0.5" transform="rotate(0 50 50)"/>
+  <ellipse cx="50" cy="22" rx="5" ry="8" fill="#e8b4c8" opacity="0.5" transform="rotate(72 50 50)"/>
+  <ellipse cx="50" cy="22" rx="5" ry="8" fill="#e8b4c8" opacity="0.5" transform="rotate(144 50 50)"/>
+  <ellipse cx="50" cy="22" rx="5" ry="8" fill="#e8b4c8" opacity="0.5" transform="rotate(216 50 50)"/>
+  <ellipse cx="50" cy="22" rx="5" ry="8" fill="#e8b4c8" opacity="0.5" transform="rotate(288 50 50)"/>
+  <!-- Centro flor -->
+  <circle cx="50" cy="50" r="6" fill="#f5e6f0" opacity="0.6"/>
+
+  <!-- Mochi: 3 bolitas apiladas tipo daifuku -->
+  <ellipse cx="50" cy="78" rx="18" ry="7" fill="#ede9f5" opacity="0.4"/>
+
+  <!-- Bola inferior -->
+  <circle cx="50" cy="72" r="12" fill="#faf7f5"/>
+  <circle cx="50" cy="72" r="12" fill="none" stroke="#d4cce8" stroke-width="1.2"/>
+  <!-- Relleno visible -->
+  <circle cx="50" cy="72" r="6" fill="#e8b4c8" opacity="0.7"/>
+
+  <!-- Bola media izquierda -->
+  <circle cx="38" cy="62" r="10" fill="#ede9f5"/>
+  <circle cx="38" cy="62" r="10" fill="none" stroke="#d4cce8" stroke-width="1.2"/>
+  <circle cx="38" cy="62" r="5" fill="#9b8ec4" opacity="0.5"/>
+
+  <!-- Bola media derecha -->
+  <circle cx="62" cy="62" r="10" fill="#ede9f5"/>
+  <circle cx="62" cy="62" r="10" fill="none" stroke="#d4cce8" stroke-width="1.2"/>
+  <circle cx="62" cy="62" r="5" fill="#9b8ec4" opacity="0.5"/>
+
+  <!-- Palo de paleta -->
+  <rect x="48" y="78" width="4" height="12" rx="2" fill="#d6c4a8"/>
+
+  <!-- Pequeño pétalo sakura encima -->
+  <ellipse cx="50" cy="48" rx="3.5" ry="5.5" fill="#e8b4c8" opacity="0.9" transform="rotate(-20 50 48)"/>
+  <ellipse cx="55" cy="45" rx="3.5" ry="5.5" fill="#e8b4c8" opacity="0.9" transform="rotate(20 55 45)"/>
+  <circle cx="52" cy="46" r="2" fill="#f5e6f0"/>
+</svg>

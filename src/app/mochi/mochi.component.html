@@ -1,0 +1,40 @@
+<article class="detail-view container-fluid px-0">
+  <div class="row g-0 g-md-5 align-items-center">
+
+    <div class="col-12 col-md-5">
+      <img src="assets/images/mochi.jpg" alt="Mochi y Daifuku de Hanami Sweets" class="detail-image"/>
+    </div>
+
+    <div class="col-12 col-md-7 ps-md-4 pt-4 pt-md-0">
+      <span class="badge-lila detail-tag">🍡 Clásico</span>
+      <h2>Mochi & Daifuku</h2>
+      <div class="divider"><span class="divider-icon">✿</span></div>
+
+      <p class="detail-text">
+        El <em>mochi</em> es uno de los pilares de la repostería japonesa. Elaborado con
+        <em>mochigome</em>, un arroz glutinoso de grano corto que se machaca hasta obtener
+        una masa suave y elástica, tiene una textura incomparable: firme por fuera y
+        fundente por dentro.
+      </p>
+      <p class="detail-text mt-3">
+        Nuestros <em>daifuku</em> —mochi relleno— se elaboran a diario con rellenos de
+        temporada. Cada pieza pesa exactamente 45 g y se presenta en cajitas de regalo
+        de papel washi.
+      </p>
+
+      <div class="sabores-section mt-4">
+        <p class="sabores-label">Rellenos disponibles</p>
+        <div class="sabores-chips">
+          <span
+            *ngFor="let s of sabores"
+            class="sabor-chip"
+            [style.background-color]="s.color + '20'"
+            [style.border-color]="s.color + '60'"
+            [style.color]="s.color"
+          >{{ s.nombre }}</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</article>
